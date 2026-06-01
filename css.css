@@ -1,6 +1,7 @@
 *{
     padding: 0px;
     margin:0px;
+    box-sizing:  border-box;
     text-decoration: none;
     list-style: none;
     font-family:"Source Sans 3", sans-serif;
@@ -67,11 +68,314 @@ text-align: center;
 }
 
 .block>h2{
-
+font-family: 'IBM Plex Mono', monospace;
+font-weight: 600;
+font-size: 30px;
+line-height: 54px;
+letter-spacing: 0%;
+text-align: center;
+width: 895px;
+color: white;
 }
 .block>p{
     margin-top: 15px;
+    font-family: 'Source Sans Pro';
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: center;
+width: 382px;
+color: #FFFFFF60;
 }
 .block>button{
+background-color: #FCE72D;
    margin-top: 57px;
+   padding: 15px 54px 15px 54px;
+   border-radius: 100px;
+}
+.img-with-back{
+    width: 289px;
+    height: 417px;
+    margin-top: 31px;
+    background: linear-gradient(103.45deg, rgba(85, 70, 252, 0.94) 0%, #6113C4 99.58%) left bottom / 224px 224px no-repeat;
+}
+.img-with-back>img{
+    width: 264px;
+    height: 395px;
+    margin-left: 25px;
+}
+.profile{
+    width: auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-bottom: 135px;
+}
+.profile>h2{
+    margin-top: 132px;
+    font-family:' IBM Plex Mono', monospace;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.profile>span{
+    margin-top: 10px;
+    color: #808080;
+    font-family: 'Source Sans Pro';
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.profile>div{
+    display: flex;
+    margin-top: 54px;
+    gap: 76px;
+}
+.p-1{
+font-family: 'Source Sans Pro';
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+width: 493px;
+}
+.p-2{
+width: 493px;
+font-family: 'Source Sans Pro';
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+margin-top: 20px;
+}
+
+.skilss-with-col{
+    width: auto;
+    height: 812px;
+    background-color: #F7F7FB;
+    padding: 122px 225px 183px 225px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.skilss-with-col>h2{
+font-family: 'IBM Plex Mono';
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}        
+.skilss-with-col>p{
+    font-family: 'Source Sans Pro';
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+margin-top:10px;
+color:#808080;
+
+}
+.skill-with-col-grid{
+    display: grid;
+     grid-template-columns: repeat(3, 310px);
+     gap: 30px;
+     margin-top: 83px;
+}
+.skill-with-col-grid>div{
+    background-color: white;
+    box-shadow: 0px 15px 30px 0px #0000001A;
+    width:310px;
+    height: 100px;
+    padding: 23px 131px 24px 23px;
+    display: flex;
+}
+.flex{
+   margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+.flex>h3{
+     white-space: nowrap;
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 600;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+margin-top: 5px;
+}
+
+.flex>p{
+    color: #A3A3A3;
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.project-with{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    padding-top: 135px;
+}
+.project >img {
+width: 475px;
+height: 356px;
+}
+.project-div{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:  60px 40px;
+    margin-top: 83px;
+}
+.project-with>h2{
+  font-family: 'IBM Plex Mono';
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.project-with>p{
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.project > h3{
+font-family: 'Source Sans Pro' , monospace;
+font-weight: 600;
+font-size: 20px;
+margin-top: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.project>p{
+    margin-top: 16px;
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 400;
+font-size: 18px;
+color: #808080;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+.feedback-block{
+    display: flex;
+    margin-bottom: 35px;
+}
+.feedback-block>div{
+    margin-left: 20px;
+}
+.feedback-block>div>h3{
+    font-family:' Source Sans Pro', monospace;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.feedback-block>div>p{
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 600;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+margin-top: 5px;
+}
+.feedback{
+    display: flex;
+    justify-content: space-between;
+    width: 980px;
+    height: 510px;
+    margin-top: 170px;
+    padding: 58px 57px 40px 74px;
+background: #F7F7FB url('img/Rectangle 19.png') center no-repeat;
+}
+.first>input , .sec >input{
+width: 172px;
+height: 41px;
+margin-top: 10px;
+}
+.third , .four{
+     grid-column: span 2; 
+}
+
+.third>input{
+    width: 374px;
+    height: 41px;
+    margin-top: 10px;
+}
+.four>input{
+    width: 374px;
+    height: 141px;
+    margin-top: 10px;
+}
+.feedback-grid{
+   display: grid;
+  gap: 10px;
+}
+.feedback-left>h2{
+    font-family: 'IBM Plex Mono' ;
+font-weight: 600;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.feedback-left>p{
+    margin-top: 20px;
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #808080;
+margin-bottom: 42px;
+}
+.button-send-feedback{
+    width: 100px;
+    height: 36px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Source Sans Pro ' ,monospace;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+grid-column: 2;
+  justify-self: end;
+}
+.footer-end{
+    font-family: 'Source Sans Pro' , monospace;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 5%;
+text-align: center;
+margin-top: 33px;
+margin-bottom: 33px;
 }
